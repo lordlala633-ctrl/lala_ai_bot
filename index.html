@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Lala Ai Bot</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;width:100%;background:#000;font-family:Inter, Poppins, Arial, sans-serif;overflow:hidden;color:#fff}
+  .navbar{position:fixed;top:0;left:0;width:100%;display:flex;justify-content:center;gap:36px;padding:14px 10px;z-index:30;background:rgba(0,0,0,0.35);backdrop-filter:blur(8px)}
+  .navbar a{color:#ff2b2b;text-decoration:none;font-weight:700;font-size:18px;letter-spacing:0.6px;text-shadow:0 0 10px rgba(255,43,43,0.9);transition:all .18s ease}
+  .navbar a:hover{color:#fff;text-shadow:0 0 18px #fff,0 0 28px rgba(255,43,43,0.9);transform:translateY(-2px)}
+
+  .slideshow{position:fixed;inset:0;z-index:0;overflow:hidden}
+  .slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:fade 20s infinite linear}
+  .slideshow img:nth-child(1){animation-delay:0s}
+  .slideshow img:nth-child(2){animation-delay:5s}
+  .slideshow img:nth-child(3){animation-delay:10s}
+  .slideshow img:nth-child(4){animation-delay:15s}
+  @keyframes fade{
+    0%{opacity:0;transform:scale(1.02)}
+    5%{opacity:1;transform:scale(1)}
+    25%{opacity:1;transform:scale(1)}
+    30%{opacity:0;transform:scale(1.02)}
+    100%{opacity:0;transform:scale(1.02)}
+  }
+
+  .overlay{position:fixed;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.55));z-index:5;pointer-events:none}
+
+  .center-wrap{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:20;display:flex;flex-direction:column;align-items:center;gap:18px;padding:20px}
+  .bot-card{width:320px;max-width:78vw;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:18px;padding:18px;display:flex;flex-direction:column;align-items:center;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.04)}
+  .bot-img{width:220px;height:220px;border-radius:16px;overflow:hidden;display:grid;place-items:center;box-shadow:0 18px 60px rgba(0,0,0,0.6),0 0 40px rgba(255,43,43,0.06);border:3px solid rgba(255,43,43,0.08);background:linear-gradient(180deg,#07070a,#0b0710)}
+  .bot-img img{width:92%;height:92%;object-fit:contain;filter:drop-shadow(0 8px 30px rgba(255,43,43,0.12))}
+
+  .title{font-size:34px;font-weight:800;color:#fff;text-shadow:0 0 20px rgba(255,43,43,0.95);letter-spacing:1px;text-align:center;white-space:nowrap;overflow:hidden;border-right:.15em solid #ff2b2b;width:0;animation:typing 4s steps(30,end) forwards,blink-caret 0.75s step-end infinite;}
+  @keyframes typing {from {width: 0} to {width: 100%}}
+  @keyframes blink-caret {50% {border-color: transparent}}
+
+  .subtitle{font-size:18px;color:rgba(255,255,255,0.9);margin-top:8px;text-align:center;opacity:0;animation:fadeIn 2s ease forwards;animation-delay:4s;}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+  .bottom{position:fixed;left:0;right:0;bottom:14px;text-align:center;z-index:28;color:#d1d1d1;font-size:14px;text-shadow:0 0 10px rgba(0,0,0,0.5)}
+
+  @media(max-width:640px){
+    .bot-card{width:78vw;padding:12px}
+    .bot-img{width:160px;height:160px}
+    .title{font-size:22px}
+  }
+</style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#">Home</a>
+    <a href="#">Tools</a>
+  </nav>
+
+  <div class="slideshow">
+    <img src="https://i.ibb.co/dsKrcRbS/IMG-20250917-WA0070.jpg" alt="bg1">
+    <img src="https://i.ibb.co/gFfD53S4/710649.jpg" alt="bg2">
+    <img src="https://i.ibb.co/60FZzCXf/1342989.png" alt="bg3">
+    <img src="https://i.ibb.co/M56ZzCXf/1299888.png" alt="bg4">
+  </div>
+
+  <div class="overlay"></div>
+
+  <main class="center-wrap">
+    <div class="bot-card">
+      <div class="bot-img">
+        <img src="https://cdn-icons-png.flaticon.com/512/4712/4712100.png" alt="AI Bot">
+      </div>
+      <div class="title">Hello! I'm Lala Ai Bot</div>
+      <div class="subtitle">Your Smart Assistant</div>
+    </div>
+  </main>
+
+  <div class="bottom">Made By Lala | All Rights Reserved 2024</div>
+</body>
+</html>
